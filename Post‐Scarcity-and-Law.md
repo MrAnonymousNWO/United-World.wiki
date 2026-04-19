@@ -1,4 +1,3 @@
-# 
 **Post-scarcity and law** describes the transformation of legal and political order in a world where basic necessities can increasingly be provided through **automation, advanced infrastructure, artificial intelligence, energy abundance, and optimized distribution systems**. In the doctrine of **Juridical Singularity**, this concept is essential because traditional law is seen as deeply shaped by scarcity. If scarcity declines, the old legal architecture loses much of its original purpose.
 
 Most legal systems were built to manage conflict over limited goods. Property law, taxation, contract law, trade regulation, labor systems, and many forms of political competition all emerged in a world where resources were finite, access was unequal, and institutions had to allocate shortage. In a post-scarcity setting, that logic begins to change.
